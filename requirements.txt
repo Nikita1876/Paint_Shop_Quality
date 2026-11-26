@@ -1,0 +1,8 @@
+# The pandas reference, the generator and the tests need only this.
+pandas>=2.0
+plotly>=5.0
+streamlit>=1.40
+
+# The Spark pipeline additionally needs PySpark. On Databricks it is already present,
+# so it is listed separately rather than pinned here:
+#   pip install "pyspark>=3.5"

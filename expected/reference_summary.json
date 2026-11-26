@@ -1,0 +1,184 @@
+{
+  "bronze_rows": 204000,
+  "silver_clean_rows": 192042,
+  "silver_reject_rows": 11958,
+  "reject_reasons": {
+    "DUPLICATE": 4000,
+    "MISSING_STATION": 2424,
+    "ORPHAN_STATION": 1171,
+    "RANGE_VIOLATION": 1997,
+    "TIMESTAMP_ANOMALY": 1538,
+    "UNKNOWN_CATEGORY": 828
+  },
+  "gold_fact_rows": 192042,
+  "llm_chunks": {
+    "eligible": 48897,
+    "dropped_too_short": 0,
+    "dropped_near_duplicate": 143145
+  },
+  "kpi_by_station": [
+    {
+      "station_id": "PS-INSP-01",
+      "defects": 32151,
+      "vehicles": 23762,
+      "mean_size_mm": 2.1127,
+      "rework_rate": 0.1474,
+      "defects_per_1000_vehicles": 1353.0427
+    },
+    {
+      "station_id": "PS-INSP-02",
+      "defects": 31837,
+      "vehicles": 23540,
+      "mean_size_mm": 2.1107,
+      "rework_rate": 0.1511,
+      "defects_per_1000_vehicles": 1352.4639
+    },
+    {
+      "station_id": "PS-INSP-03",
+      "defects": 32024,
+      "vehicles": 23636,
+      "mean_size_mm": 2.1153,
+      "rework_rate": 0.15,
+      "defects_per_1000_vehicles": 1354.8824
+    },
+    {
+      "station_id": "PS-INSP-04",
+      "defects": 31884,
+      "vehicles": 23650,
+      "mean_size_mm": 2.0972,
+      "rework_rate": 0.1459,
+      "defects_per_1000_vehicles": 1348.1607
+    },
+    {
+      "station_id": "PS-INSP-05",
+      "defects": 32002,
+      "vehicles": 23689,
+      "mean_size_mm": 2.1171,
+      "rework_rate": 0.1502,
+      "defects_per_1000_vehicles": 1350.9224
+    },
+    {
+      "station_id": "PS-INSP-06",
+      "defects": 32144,
+      "vehicles": 23648,
+      "mean_size_mm": 2.1127,
+      "rework_rate": 0.1495,
+      "defects_per_1000_vehicles": 1359.2693
+    }
+  ],
+  "kpi_by_defect_type": [
+    {
+      "defect_type": "Staubeinschluss",
+      "defects": 33402,
+      "mean_size_mm": 2.1123,
+      "mean_severity": 1.8327,
+      "rework_rate": 0.1498
+    },
+    {
+      "defect_type": "Laeufer",
+      "defects": 27624,
+      "mean_size_mm": 2.1145,
+      "mean_severity": 1.8388,
+      "rework_rate": 0.1505
+    },
+    {
+      "defect_type": "Einschluss",
+      "defects": 26362,
+      "mean_size_mm": 2.1095,
+      "mean_severity": 1.8434,
+      "rework_rate": 0.1514
+    },
+    {
+      "defect_type": "Nadelstich",
+      "defects": 26284,
+      "mean_size_mm": 2.1181,
+      "mean_severity": 1.8275,
+      "rework_rate": 0.1469
+    },
+    {
+      "defect_type": "Krater",
+      "defects": 26196,
+      "mean_size_mm": 2.1054,
+      "mean_severity": 1.8289,
+      "rework_rate": 0.15
+    },
+    {
+      "defect_type": "Orangenhaut",
+      "defects": 26114,
+      "mean_size_mm": 2.1061,
+      "mean_severity": 1.831,
+      "rework_rate": 0.1456
+    },
+    {
+      "defect_type": "Kocher",
+      "defects": 26060,
+      "mean_size_mm": 2.1104,
+      "mean_severity": 1.8333,
+      "rework_rate": 0.1486
+    }
+  ],
+  "kpi_by_shift": [
+    {
+      "shift_code": "F",
+      "defects": 63916,
+      "rework_rate": 0.1368
+    },
+    {
+      "shift_code": "N",
+      "defects": 64115,
+      "rework_rate": 0.1709
+    },
+    {
+      "shift_code": "S",
+      "defects": 64011,
+      "rework_rate": 0.1392
+    }
+  ],
+  "overall_rework_rate": 0.149,
+  "station_defect_flagged": [
+    {
+      "station_id": "PS-INSP-05",
+      "defect_type": "Staubeinschluss",
+      "defects": 10468,
+      "lift": 1.8807
+    }
+  ],
+  "weekly_spikes": [
+    {
+      "line": "Linie 2",
+      "iso_week": "2026-W11",
+      "defect_type": "Laeufer",
+      "defects": 1000,
+      "median_week": 501.5,
+      "ratio": 1.994
+    },
+    {
+      "line": "Linie 2",
+      "iso_week": "2026-W12",
+      "defect_type": "Laeufer",
+      "defects": 1081,
+      "median_week": 501.5,
+      "ratio": 2.1555
+    }
+  ],
+  "shift_rework": [
+    {
+      "shift_code": "N",
+      "defects": 64115,
+      "rework_rate": 0.1709,
+      "uplift_pp": 2.1944
+    },
+    {
+      "shift_code": "S",
+      "defects": 64011,
+      "rework_rate": 0.1392,
+      "uplift_pp": -0.9835
+    },
+    {
+      "shift_code": "F",
+      "defects": 63916,
+      "rework_rate": 0.1368,
+      "uplift_pp": -1.2163
+    }
+  ]
+}
