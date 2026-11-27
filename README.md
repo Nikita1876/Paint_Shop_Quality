@@ -4,6 +4,11 @@ A bronze → silver → gold data pipeline over vehicle surface-inspection recor
 in PySpark for Databricks, with quality gates whose recall is **measured rather than
 assumed**, and a gold layer that prepares quality-assured text for an LLM application.
 
+[Download the six-slide KPI Partners interview presentation](./Paint_Shop_Quality_KPI_Presentation.pptx).
+It includes paced speaker notes for a five-minute walkthrough and clearly separates
+validated pandas results from the PySpark/Databricks path, which still needs runtime
+validation.
+
 The interesting part is not the medallion architecture. It is that the source data has
 deliberately injected faults whose locations are known, so the pipeline can be scored:
 
